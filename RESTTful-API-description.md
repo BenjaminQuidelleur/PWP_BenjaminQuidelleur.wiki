@@ -142,7 +142,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *![]("R:\Oulu studies\pwp\UseCaseDiagram1.png")*
+:pencil2: *![]("https://ibb.co/6DQ0GGF")*
 
 
 
