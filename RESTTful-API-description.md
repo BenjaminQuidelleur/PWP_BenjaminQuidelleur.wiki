@@ -50,6 +50,9 @@ You can get a maximum of 7.5 points after completing this Chapter. More detailed
 
 <bloquote>
 
+Not only the API would allow users to get(fetch) and view different sport-related information such as player stats, games schedule, lyrics, and choreographies ... but it also permits them to interact and vote for the upcoming events or songs. Additionally, the API connection serves as a payment method for the client to buy game tickets, food, and other goodies
+
+
 Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
