@@ -220,55 +220,53 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|song_id|integer|integer value|||| 
-|choreography_id|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|song_id|integer|integer value|||oreign key in songs table| 
+|choreography_id|varchar|string value with maximum characters 45|||Foreign key in choreography table| 
+|liked|integer|integer value|||| 
+|play_count|integer|integer value|||| 
 
 
 
-<strong>Events</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
-
-
-
-<strong>Events</strong>
+<strong>Songs</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|title|varchar|string value with maximum characters 255|Title of the song||| 
+|album_id|varchar|string value with maximum characters 255|||Foreign key in album table| 
+|artist_id|varchar|string value with maximum characters 255|||Foreign key in artists table| 
+|lyrics|text|string value with maximum characters 255||Lyrics of the song|| 
+|length|integer|integer value|Length of the song||| 
 
 
 
-<strong>Events</strong>
+
+<strong>Choreography</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|id|integer|integer values, can not be null|Primary key for choreography table|unique primary key,auto-increment| Foreign key in interaction tables| 
+
+
+
+
+<strong>Artists</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in interactions table| 
+
+
+<strong>Albums</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for album table|unique primary key,auto-increment| Foreign key in interaction table| 
+
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
