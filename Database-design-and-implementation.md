@@ -228,12 +228,12 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|id|integer|integer values, can not be null|Primary key for song table|unique primary key,auto-increment| Primary key, Foreign key in interactions table| 
 |title|varchar|string value with maximum characters 255|Title of the song||| 
-|album_id|varchar|string value with maximum characters 255|||Foreign key in album table| 
-|artist_id|varchar|string value with maximum characters 255|||Foreign key in artists table| 
-|lyrics|text|string value with maximum characters 255||Lyrics of the song|| 
-|length|integer|integer value|Length of the song||| 
+|album_id|integer|integer value with number width of 11|album identifier||Foreign key in album table| 
+|artist_id|integer|integer value with number width of 11|artist identifier||Foreign key in artists table| 
+|lyrics|text|text value|Lyrics of the song||| 
+|length|integer|integer value|Time of the song||| 
 
 
 
@@ -253,7 +253,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in interactions table| 
+|id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in songs table| 
 
 
 <strong>Albums</strong>
@@ -261,7 +261,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for album table|unique primary key,auto-increment| Foreign key in interaction table| 
+|id|integer|integer values, can not be null|Primary key for album table|unique primary key,auto-increment| Foreign key in songs table| 
 
 
 
