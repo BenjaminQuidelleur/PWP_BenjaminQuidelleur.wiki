@@ -157,7 +157,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for order table|unique primary key,auto-increment| Foreign key in Orders_product and Discount_user tables| 
+|id|integer|integer values, can not be null|Primary key for order table|unique primary key,auto-increment| Foreign key in Orders_product table| 
 |total_price|integer|integer value with number width of 11|total price of the order||| 
 |user_id|integer|integer value|user identifier from user table||Foreign key in user table| 
 
@@ -166,7 +166,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orderstable| 
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in orders table| 
 |product_id|integer|integer value with maximum characters 11|product identifier|||Foreign key in product table | 
 |order_id|integer|integer value with maximum characters 11|order identifier||Foreign key in order table| 
 
@@ -180,7 +180,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |price|varchar|string value with maximum characters 255|product price||| 
 |available|binary(1)|0 or 1|Availability of a product|default to 0|| 
 |description|text|text value|desciption of the product||| 
-|category|varchar|string value with maximum characters 255|||| 
+|category|varchar|string value with maximum characters 255|category of product||| 
 
 <strong>Product_store</strong>
 
