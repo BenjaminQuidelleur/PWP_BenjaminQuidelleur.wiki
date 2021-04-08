@@ -127,13 +127,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|id|integer|integer values, can not be null|Primary key for roles table|unique primary key,auto-increment| Foreign key in users table| 
+|name|varchar|string value with maximum characters 255|name of role||| 
+
 
 <strong>Discount_User</strong>
 
@@ -141,25 +137,20 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|discount_id|integer|string value with maximum characters 45|||| 
+|user_id|varchar|string value with maximum characters 45|||Foreign key | 
+|expiry_date|date|date value|||| 
 
 <strong>Discounts</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment|| 
+|value|integer|integer value with maximum of 11|||| 
+|type|varchar|string value with maximum characters 11|||| 
+|stackable|binary||||| 
+ 
 
 <strong>Orders</strong>
 
@@ -167,12 +158,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|total_price|varchar|string value with maximum characters 255|||| 
+|user_id|integer|integer value|||Foreign key in user table| 
 
 <strong>Order_product</strong>
 
@@ -180,12 +167,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|product_id|integer|integer value with maximum characters 11||||Foreign key in product table | 
+|order_id|integer|integer value with maximum characters 11|||Foreign key in order table| 
 
 <strong>Products</strong>
 
@@ -193,12 +176,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|name|varchar|string value with maximum characters 255|||| 
+|price|varchar|string value with maximum characters 255|||| 
+|available|varchar|string value with maximum characters 255|||| 
+|description|varchar|string value with maximum characters 255|||| 
+|category|varchar|string value with maximum characters 45|||| 
 
 <strong>Product_store</strong>
 
@@ -206,12 +188,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|product_id|integer|integer value with maximum characters 11||||Foreign key in product table | 
+|store_id|integer|integer value with maximum characters 11|||Foreign key in store table| 
 
 <strong>Stores</strong>
 
@@ -225,6 +203,73 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |api_token|varchar|string value with maximum characters 255|||| 
 |name|varchar|string value with maximum characters 45|||| 
 |role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Events</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|description|text|text value|||| 
+|starting|datetime|string value with maximum characters 255|||| 
+|ending|datetime|string value with maximum characters 255|||| 
+
+<strong>Interactions</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|song_id|integer|integer value|||| 
+|choreography_id|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+
+
+<strong>Events</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+
+
+<strong>Events</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+
+
+<strong>Events</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![db](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/db.PNG)
