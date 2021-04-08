@@ -137,9 +137,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for discount_user table|unique primary key,auto-increment| Primary key| 
-|discount_id|integer|integer value with number width of 11|||Foreign key belong to discount table| 
+|discount_id|integer|integer value with number width of 11|discount identifier||Foreign key belong to discount table| 
 |user_id|integer|integer value with number width of 11|user_id from user table||Foreign key belong to user table | 
-|expiry_date|date|date value|Expiration date of the discount||| 
+|expiration_date|date|date value|Expiration date of the discount||| 
 
 <strong>Discounts</strong>
 
@@ -158,8 +158,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for order table|unique primary key,auto-increment| Foreign key in Orders_product and Discount_user tables| 
-|total_price|integer|integer value with number width of 11|||| 
-|user_id|integer|integer value|||Foreign key in user table| 
+|total_price|integer|integer value with number width of 11|total price of the order||| 
+|user_id|integer|integer value|user identifier from user table||Foreign key in user table| 
 
 <strong>Order_product</strong>
 
@@ -167,20 +167,20 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orderstable| 
-|product_id|integer|integer value with maximum characters 11||||Foreign key in product table | 
-|order_id|integer|integer value with maximum characters 11|||Foreign key in order table| 
+|product_id|integer|integer value with maximum characters 11|product identifier|||Foreign key in product table | 
+|order_id|integer|integer value with maximum characters 11|order identifier||Foreign key in order table| 
 
 <strong>Products</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|name|varchar|string value with maximum characters 255|||| 
-|price|varchar|string value with maximum characters 255|||| 
+|id|integer|integer values, can not be null|Primary key for products table|unique primary key,auto-increment| Foreign key in orders_product table| 
+|name|varchar|string value with maximum characters 255|product name||| 
+|price|varchar|string value with maximum characters 255|product price||| 
 |available|binary(1)|0 or 1|Availability of a product|default to 0|| 
-|description|varchar|string value with maximum characters 255|||| 
-|category|varchar|string value with maximum characters 45|||| 
+|description|text|text value|desciption of the product||| 
+|category|varchar|string value with maximum characters 255|||| 
 
 <strong>Product_store</strong>
 
@@ -216,10 +216,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for interactions table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|song_id|integer|integer value with number width of 11|||Foreign key belong to songs table| 
-|choreography_id|integer|integer value with number width of 11|||Foreign key in choreography table| 
-|liked|integer|integer value with number width of 11|||| 
-|play_count|integer|integer value with number width of 11|||| 
+|song_id|integer|integer value with number width of 11|song identifier from song table||Foreign key belong to songs table| 
+|choreography_id|integer|integer value with number width of 11|choreography identifier from choreography table||Foreign key in choreography table| 
+|liked|integer|integer value with number width of 11|number of like on the song||| 
+|play_count|integer|integer value with number width of 11|number of vote on the song||| 
 
 
 
