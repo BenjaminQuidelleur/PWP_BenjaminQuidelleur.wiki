@@ -108,13 +108,17 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 ---
 
 :pencil2: *The table can have the following structure*
-
+Users
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer||||| 
+|username|varchar(255)||||| 
+|email|varchar(255)||||| 
+|password|varchar(255)||||| 
+|api_token|varchar(255)||||| 
+|name|varchar(45)||||| 
+|role_id|varchar(45)||||| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![db](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/db.PNG)
