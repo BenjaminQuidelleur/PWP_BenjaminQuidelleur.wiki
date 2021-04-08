@@ -115,12 +115,12 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|username|varchar|string value with maximum characters 255|username of user||| 
+|email|varchar|string value with maximum characters 255|email of user||| 
+|password|varchar|string value with maximum characters 255|password of user||| 
+|api_token|varchar|string value with maximum characters 255|api_token for identification of user||| 
+|name|varchar|string value with maximum characters 45|name of user||| 
+|role_id|varchar|string value with maximum characters 45|describe the role|Foreign key|Foreign key belong to table role| 
 
 <strong>Roles</strong>
 
@@ -136,18 +136,18 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|discount_id|integer|string value with maximum characters 45|||| 
-|user_id|varchar|string value with maximum characters 45|||Foreign key | 
-|expiry_date|date|date value|||| 
+|id|integer|integer values, can not be null|Primary key for discount_user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|discount_id|integer|string value with maximum characters 45|||Foreign key belong to discount table| 
+|user_id|varchar|string value with maximum characters 45|||Foreign key belong to user table | 
+|expiry_date|date|date value|Expiration date of the discount||| 
 
 <strong>Discounts</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment|| 
-|value|integer|integer value with maximum of 11|||| 
+|id|integer|integer values, can not be null|Primary key for discounts table|unique primary key,auto-increment|| 
+|value|integer|integer value with number width of 11|||| 
 |type|varchar|string value with maximum characters 11|||| 
 |stackable|binary||||| 
  
@@ -157,8 +157,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|total_price|varchar|string value with maximum characters 255|||| 
+|id|integer|integer values, can not be null|Primary key for order table|unique primary key,auto-increment| Foreign key in Orders_product and Discount_user tables| 
+|total_price|integer|integer value with number width of 11|||| 
 |user_id|integer|integer value|||Foreign key in user table| 
 
 <strong>Order_product</strong>
@@ -166,7 +166,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orderstable| 
 |product_id|integer|integer value with maximum characters 11||||Foreign key in product table | 
 |order_id|integer|integer value with maximum characters 11|||Foreign key in order table| 
 
@@ -178,7 +178,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
 |name|varchar|string value with maximum characters 255|||| 
 |price|varchar|string value with maximum characters 255|||| 
-|available|varchar|string value with maximum characters 255|||| 
+|available|binary(1)|0 or 1|Availability of a product|default to 0|| 
 |description|varchar|string value with maximum characters 255|||| 
 |category|varchar|string value with maximum characters 45|||| 
 
