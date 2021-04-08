@@ -117,8 +117,20 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|user collection      | /api/users/             |   List of all users          |
+|user item       | /api/users/{user}             |     representation of one user           |
+|role by user       | /api/users/{user}/role/             |     role of one user |
+|discounts collection | /api/discounts/             |     List of all discounts  |
+|discount by user      | /api/users/{user}/discounts/             |     List of all discounts for one user|
+|song collection      | /api/interactions/songs/             |  List of all songs|
+|song item     | /api/interactions/songs/{title}            |  Representation of one song|
+|choreography collection      | /api/interactions/choreographies/             |  List of all choreographies|
+|artist collection      | /api/artists/             |     List of all artists|
+|artist item      | /api/artists/{artist}            |     representation of one artist|
+|user item       | /api/users/{user}             |     representation of one user           |
+|user item       | /api/users/{user}             |     representation of one user           |
+|user item       | /api/users/{user}             |     representation of one user           |
+|user item       | /api/users/{user}             |     representation of one user           |
 
 
 :pencil2: *Draw here your state machine diagram*
