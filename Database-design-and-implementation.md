@@ -112,7 +112,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|||| 
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
 |username|varchar|string value with maximum characters 255|||| 
 |email|varchar|string value with maximum characters 255|||| 
 |password|varchar|string value with maximum characters 255|||| 
