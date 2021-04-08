@@ -127,10 +127,18 @@ You can get a maximum of 2.5 points after completing this section.
 |choreography collection      | /api/interactions/choreographies/             |  List of all choreographies|
 |artist collection      | /api/artists/             |     List of all artists|
 |artist item      | /api/artists/{artist}            |     representation of one artist|
+|album collection      | /api/albums/             |     List of all artists|
+|album item      | /api/artists/{artist}/albums/{album}/            |     representation of one artist|
+|all orders      | /api/orders/             |     List of all orders           |
+|orders by user       | /api/orders/{user}/             |     Orders of one user           |
+|       | /api/users/{user}             |     representation of one user           |
 |user item       | /api/users/{user}             |     representation of one user           |
-|user item       | /api/users/{user}             |     representation of one user           |
-|user item       | /api/users/{user}             |     representation of one user           |
-|user item       | /api/users/{user}             |     representation of one user           |
+|all events       | /api/events/            |     List of all events           |
+|event item       | /api/events/{id}            |     Representation of one event           |
+|all products       | /api/products/            |     List of all product           |
+|product item       | /api/products/{id}            |     Representation of one product           |
+|store by product       | /api/products/{id}/store/             |     representation of one user           |
+
 
 
 :pencil2: *Draw here your state machine diagram*
