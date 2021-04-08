@@ -136,9 +136,9 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for discount_user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|discount_id|integer|string value with maximum characters 45|||Foreign key belong to discount table| 
-|user_id|varchar|string value with maximum characters 45|||Foreign key belong to user table | 
+|id|integer|integer values, can not be null|Primary key for discount_user table|unique primary key,auto-increment| Primary key| 
+|discount_id|integer|integer value with number width of 11|||Foreign key belong to discount table| 
+|user_id|integer|integer value with number width of 11|user_id from user table||Foreign key belong to user table | 
 |expiry_date|date|date value|Expiration date of the discount||| 
 
 <strong>Discounts</strong>
@@ -146,10 +146,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for discounts table|unique primary key,auto-increment|| 
-|value|integer|integer value with number width of 11|||| 
-|type|varchar|string value with maximum characters 11|||| 
-|stackable|binary||||| 
+|id|integer|integer values, can not be null|Primary key for discounts table|unique primary key,auto-increment|Primary key| 
+|value|integer|integer value with number width of 11|value of discount ||| 
+|type|varchar|string value with maximum characters 11| type of discount||| 
+|stackable|binary|value 0 or 1|if the discount can be stackable||| 
  
 
 <strong>Orders</strong>
@@ -188,8 +188,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|product_id|integer|integer value with maximum characters 11||||Foreign key in product table | 
-|store_id|integer|integer value with maximum characters 11|||Foreign key in store table| 
+|product_id|integer|integer value with maximum characters 11|product identifier|||Foreign key in product table | 
+|store_id|integer|integer value with maximum characters 11|store identifier||Foreign key in store table| 
 
 <strong>Stores</strong>
 
@@ -197,33 +197,29 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|||| 
-|email|varchar|string value with maximum characters 255|||| 
-|password|varchar|string value with maximum characters 255|||| 
-|api_token|varchar|string value with maximum characters 255|||| 
-|name|varchar|string value with maximum characters 45|||| 
-|role_id|varchar|string value with maximum characters 45|||| 
+|contact|text|text value|contact of the store||| 
+ 
 
 <strong>Events</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|description|text|text value|||| 
-|starting|datetime|string value with maximum characters 255|||| 
-|ending|datetime|string value with maximum characters 255|||| 
+|id|integer|integer values, can not be null|Primary key for events table|unique primary key,auto-increment| Primary key| 
+|description|text|text value|description of the event||| 
+|starting|datetime|datetime value pattern|starting time and date of the event||| 
+|ending|datetime|datetime value pattern|ending time and date of the event||| 
 
 <strong>Interactions</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|song_id|integer|integer value|||oreign key in songs table| 
-|choreography_id|varchar|string value with maximum characters 45|||Foreign key in choreography table| 
-|liked|integer|integer value|||| 
-|play_count|integer|integer value|||| 
+|id|integer|integer values, can not be null|Primary key for interactions table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|song_id|integer|integer value with number width of 11|||Foreign key belong to songs table| 
+|choreography_id|integer|integer value with number width of 11|||Foreign key in choreography table| 
+|liked|integer|integer value with number width of 11|||| 
+|play_count|integer|integer value with number width of 11|||| 
 
 
 
