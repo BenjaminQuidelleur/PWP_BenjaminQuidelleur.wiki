@@ -122,6 +122,110 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |name|varchar|string value with maximum characters 45|||| 
 |role_id|varchar|string value with maximum characters 45|||| 
 
+<strong>Roles</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Discount_User</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Discounts</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Orders</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Order_product</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Products</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Product_store</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
+<strong>Stores</strong>
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
+|username|varchar|string value with maximum characters 255|||| 
+|email|varchar|string value with maximum characters 255|||| 
+|password|varchar|string value with maximum characters 255|||| 
+|api_token|varchar|string value with maximum characters 255|||| 
+|name|varchar|string value with maximum characters 45|||| 
+|role_id|varchar|string value with maximum characters 45|||| 
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 ![db](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/db.PNG)
 ## Database implementation
