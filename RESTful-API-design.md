@@ -131,8 +131,6 @@ You can get a maximum of 2.5 points after completing this section.
 |album item      | /api/artists/{artist}/albums/{album}/            |     representation of one artist|
 |all orders      | /api/orders/             |     List of all orders           |
 |orders by user       | /api/orders/{user}/             |     Orders of one user           |
-|       | /api/users/{user}             |     representation of one user           |
-|user item       | /api/users/{user}             |     representation of one user           |
 |all events       | /api/events/            |     List of all events           |
 |event item       | /api/events/{id}            |     Representation of one event           |
 |all products       | /api/products/            |     List of all product           |
