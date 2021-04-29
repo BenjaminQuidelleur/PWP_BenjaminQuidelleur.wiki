@@ -117,25 +117,13 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|user collection      | /api/users/             |   List of all users          |
-|user item       | /api/users/{user}             |     representation of one user           |
-|role by user       | /api/users/{user}/role/             |     role of one user |
-|discounts collection | /api/discounts/             |     List of all discounts  |
-|discount by user      | /api/users/{user}/discounts/             |     List of all discounts for one user|
-|song collection      | /api/interactions/songs/             |  List of all songs|
-|song item     | /api/interactions/songs/{title}            |  Representation of one song|
+|track collection      | /api/interactions/tracks/             |  List of all tracks|
+|track item     | /api/interactions/tracks/{title}            |  Representation of one track|
 |choreography collection      | /api/interactions/choreographies/             |  List of all choreographies|
 |artist collection      | /api/artists/             |     List of all artists|
 |artist item      | /api/artists/{artist}            |     representation of one artist|
 |album collection      | /api/albums/             |     List of all artists|
 |album item      | /api/artists/{artist}/albums/{album}/            |     representation of one artist|
-|all orders      | /api/orders/             |     List of all orders           |
-|orders by user       | /api/orders/{user}/             |     Orders of one user           |
-|all events       | /api/events/            |     List of all events           |
-|event item       | /api/events/{id}            |     Representation of one event           |
-|all products       | /api/products/            |     List of all product           |
-|product item       | /api/products/{id}            |     Representation of one product           |
-|store by product       | /api/products/{id}/store/             |     representation of one user           |
 
 
 
