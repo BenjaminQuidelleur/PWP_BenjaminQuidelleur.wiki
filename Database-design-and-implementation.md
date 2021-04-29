@@ -109,106 +109,16 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-<strong>Users</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|username|varchar|string value with maximum characters 255|username of user||| 
-|email|varchar|string value with maximum characters 255|email of user||| 
-|password|varchar|string value with maximum characters 255|password of user||| 
-|api_token|varchar|string value with maximum characters 255|api_token for identification of user||| 
-|name|varchar|string value with maximum characters 45|name of user||| 
-|role_id|varchar|string value with maximum characters 45|describe the role|Foreign key|Foreign key belong to table role| 
-
-<strong>Roles</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for roles table|unique primary key,auto-increment| Foreign key in users table| 
-|name|varchar|string value with maximum characters 255|name of role||| 
 
 
-<strong>Discount_User</strong>
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for discount_user table|unique primary key,auto-increment| Primary key| 
-|discount_id|integer|integer value with number width of 11|discount identifier||Foreign key belong to discount table| 
-|user_id|integer|integer value with number width of 11|user_id from user table||Foreign key belong to user table | 
-|expiration_date|date|date value|Expiration date of the discount||| 
 
-<strong>Discounts</strong>
 
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for discounts table|unique primary key,auto-increment|Primary key| 
-|value|integer|integer value with number width of 11|value of discount ||| 
-|type|varchar|string value with maximum characters 11| type of discount||| 
-|stackable|binary|value 0 or 1|if the discount can be stackable||| 
+
  
 
-<strong>Orders</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for order table|unique primary key,auto-increment| Foreign key in Orders_product table| 
-|total_price|integer|integer value with number width of 11|total price of the order||| 
-|user_id|integer|integer value|user identifier from user table||Foreign key in user table| 
-
-<strong>Order_product</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in orders table| 
-|product_id|integer|integer value with maximum characters 11|product identifier|||Foreign key in product table | 
-|order_id|integer|integer value with maximum characters 11|order identifier||Foreign key in order table| 
-
-<strong>Products</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for products table|unique primary key,auto-increment| Foreign key in orders_product table| 
-|name|varchar|string value with maximum characters 255|product name||| 
-|price|varchar|string value with maximum characters 255|product price||| 
-|available|binary(1)|0 or 1|Availability of a product|default to 0|| 
-|description|text|text value|desciption of the product||| 
-|category|varchar|string value with maximum characters 255|category of product||| 
-
-<strong>Product_store</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|product_id|integer|integer value with maximum characters 11|product identifier|||Foreign key in product table | 
-|store_id|integer|integer value with maximum characters 11|store identifier||Foreign key in store table| 
-
-<strong>Stores</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for user table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|contact|text|text value|contact of the store||| 
  
 
-<strong>Events</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for events table|unique primary key,auto-increment| Primary key| 
-|description|text|text value|description of the event||| 
-|starting|datetime|datetime value pattern|starting time and date of the event||| 
-|ending|datetime|datetime value pattern|ending time and date of the event||| 
 
 <strong>Interactions</strong>
 
@@ -216,14 +126,14 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for interactions table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|song_id|integer|integer value with number width of 11|song identifier from song table||Foreign key belong to songs table| 
+|track_id|integer|integer value with number width of 11|song identifier from song table||Foreign key belong to songs table| 
 |choreography_id|integer|integer value with number width of 11|choreography identifier from choreography table||Foreign key in choreography table| 
 |liked|integer|integer value with number width of 11|number of like on the song||| 
 |play_count|integer|integer value with number width of 11|number of vote on the song||| 
 
 
 
-<strong>Songs</strong>
+<strong>Tracks</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -244,6 +154,8 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for choreography table|unique primary key,auto-increment| Foreign key in interaction tables| 
+|name|string|string values, can not be null|name of the choreography|| |
+|description|text|text values, can not be null|Explain how to perform the choreography step by step|| |
 
 
 
@@ -254,6 +166,14 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in songs table| 
+|title|text|text values, can not be null|album's title|| |
+|release|date|text values, can not be null|Date of release|| |
+|artist|string|text values, can not be null|Artist name|| |
+|discs|integer|integer values, can not be null|Number of discs|| |
+|genre|string|string values, can not be null|Album's genre|| |
+
+
+
 
 
 <strong>Albums</strong>
