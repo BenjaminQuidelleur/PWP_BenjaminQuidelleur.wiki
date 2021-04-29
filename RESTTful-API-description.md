@@ -94,7 +94,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Not only the API would allow users to get(fetch) and view various data that was published by the admins (sport-related information such as player stats, games schedule, lyrics, and choreographies) ... but it also permits them to interact (vote for the upcoming events or songs) and publish posts after getting credentials. Additionally, the API connection serves as a payment method for the client to buy game tickets, food, and other goodies. The API follows the MVC architecture where the database is separated from the control and the interface*
+:pencil2: The In-Stadium API allows to store and fetch data from tracks and choreographies. Users can perform coordinated actions inside a stadium to support their sports team. They can for example sing a song all together and/or perform  choreography at the same time. Developers could use this API in any context of sports events which involve a crowd.
 
 ## Main concepts and relations
 ---
