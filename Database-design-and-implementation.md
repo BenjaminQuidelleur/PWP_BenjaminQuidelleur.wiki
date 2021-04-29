@@ -266,7 +266,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
-![db](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/db.PNG)
+![db](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/bd.PNG)
 ## Database implementation
 ---
 <details>
