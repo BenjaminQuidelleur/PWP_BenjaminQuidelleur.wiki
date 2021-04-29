@@ -181,23 +181,10 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: Client 1 : Fan-based application <br/> 
-Functionalities: <br/>
-Manage his profile <br/>
-Buy ticket for a game <br/>
-Order food to his seat/ Order goodies from shop <br/>
-Orientation with a map <br/>
-Synchronize song and choreography with other supporters <br/>
-The client accesses the API through the user id, and can use all kind of functionalities.
+:pencil2: 
+The first client that could use our API is a fan base app for a sports team. This app could use our API to synchronize tracks and choreography with the other fans through the app.
+The second client could be a music application that will use our API to fetch the lyrics of songs.
 
-
-Client 2 :  <br/>
-Web site sport club  for e-commerce (tickets/ place management /food)<br/>
-Functionalities:<br/>
-Manage stocks and selling of tickets. <br/>
-Manage available places and seats.<br/>
-Sell food and goodies from the sport club.<br/>
-The API is access through an admin account which allows to access to more management functionalities.
 
 
 
