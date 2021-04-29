@@ -169,11 +169,14 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|artist collection|X|||X|| 
+|artist item|X|X|||X|  
+|albums by artist|X|X||||  
+|all albums|X||||| 
+|album|X|X||X|X| 
+|track|X|X|||X|
+|Resource Name 5||||||
+|Resource Name 5|||||| 
 
 
 
