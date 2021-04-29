@@ -302,6 +302,12 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
+Addressability : All resources of our API can be addressed with a unique resource identifier (URI).<br>
+
+Uniform interface : Our API uses the same HTTP methods with the same meanings. Those methods are usually called GET, PUT, POST, DELETE and PATCH. GET always get the resource's representation. POST always add a new resource to collection. PUT always edit (or precisely, replace with a new one) resource. DELETE always delete the resource representation.<br>
+
+Connectedness : In our API, every resource in must contain link relations with other resources. There should not be an isolated state in which the client is not able to reach. Connectedness also includes information on how to access other resources.<br>
+Statelessness: Our API communication between the client and the server always contains all the information needed to perform the request. There is no session state in the server, it is kept entirely on the client's side.
 
 
 
