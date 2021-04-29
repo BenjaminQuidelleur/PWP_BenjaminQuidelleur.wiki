@@ -229,11 +229,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2: 
-The Connected Fan API has the most features in common with our API.
-The Connected Fan is a data and content delivery platform for sports teams, clubs, and organizations. The Connected Fan API enables developers to create fan engagement-oriented applications and websites. Connect data sources and services such as ticketing, streaming, social media, ecommerce, statistics and more with the Restful JSON based API who support JSON, URI Query String/CRUD. It is use for example by Ferencváros handball club.
 
-To implement our polls features in our API this one looks similar: Polls API
-Simple and powerful API for Polls, Polls API provides you with a powerful API to add polls to your website or application. This is a Rest API. A client for this API can be for example WhatsApp, Messenger, Twitter, IMessage or SMS.
 
 
 
