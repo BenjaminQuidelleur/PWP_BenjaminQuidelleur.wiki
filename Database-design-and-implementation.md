@@ -166,12 +166,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in songs table| 
-|title|text|text values, can not be null|album's title|| |
-|release|date|text values, can not be null|Date of release|| |
-|artist|string|text values, can not be null|Artist name|| |
-|discs|integer|integer values, can not be null|Number of discs|| |
-|genre|string|string values, can not be null|Album's genre|| |
-
+|name|string|string values, can not be null|Artist's name|| |
 
 
 
@@ -182,6 +177,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for album table|unique primary key,auto-increment| Foreign key in songs table| 
+|title|text|text values, can not be null|album's title|| |
+|release|date|text values, can not be null|Date of release|| |
+|artist|string|text values, can not be null|Artist name|| |
+|discs|integer|integer values, can not be null|Number of discs|| |
+|genre|string|string values, can not be null|Album's genre|| |
 
 
 
