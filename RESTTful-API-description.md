@@ -185,9 +185,8 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 :pencil2: 
-The first client that could use our API is a fan base app for a sports team. This app could use our API to synchronize tracks and choreography with the other fans through the app.
-The second client could be a music application that will use our API to fetch the lyrics of songs.
-
+The first client that could use our API is a fan base app for a sports team. This app could use our API to synchronize tracks and choreography with the other fans through the API. The users of the app would be able to fetch information about tracks, albums, artists choreographies and vote on which to choose and play
+The second client could another API that would seek information regarding the crowd such as the intensity and the high pitch in their singing to recognize and extract relevant events during football games for example.
 
 
 
