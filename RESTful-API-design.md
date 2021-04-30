@@ -302,7 +302,7 @@ You can get a maximum of 8.0 points in this section:
 
 
 :pencil2: *Write here your text*
-Addressability : All resources of our API can be addressed with a unique resource identifier (URI).<br>
+Addressability : All resources of our API can be addressed with a unique resource identifier (URI) e.i The list of albums can be accessed from \api\interaction\albums.<br>
 
 Uniform interface : Our API uses the same HTTP methods with the same meanings. Those methods are usually called GET, PUT, POST, DELETE and PATCH. GET always get the resource's representation. POST always add a new resource to collection. PUT always edit (or precisely, replace with a new one) resource. DELETE always delete the resource representation.<br>
 
