@@ -94,7 +94,7 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: The In-Stadium API allows to store and fetch data from tracks and choreographies. Users can perform coordinated actions inside a stadium to support their sports team. They can for example sing a song all together and/or perform  choreography at the same time. Developers could use this API in any context of sports events which involve a crowd.
+:pencil2: The In-Stadium API allows clients either they are other APIs, crawlers, or web applications to manage, store and fetch data from tracks and choreographies. This API can be very handy when dealing with croudwds or when synchronizing a huge number of people during an event. For instance, end users can perform coordinated actions inside a stadium to support their sports team, or an other API that automatically extracts football highlights can communicate with API to infer relevant information concerning the crowd. This API offers an easy way of managing tracks and choreographies as well as a uniform interface for different end users.
 
 ## Main concepts and relations
 ---
