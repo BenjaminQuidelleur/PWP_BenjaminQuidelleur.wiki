@@ -123,6 +123,7 @@ You can get a maximum of 2.5 points after completing this section.
 |album item      | /api/artists/{artist}/albums/{album}/            |     representation of one artist|
 |track item     | /api/artists/{artist}/albums/{album}/{disc}/{track}/            |  Representation of one track|
 |choreography item      | /api/artists/{artist}/albums/{album}/{disc}/{track}/{choreography}           |  Representation of one choreography|
+|choreography collection     | /api/choreographies/           |  List of all choreographies|
 
 
 :pencil2: *Draw here your state machine diagram*
