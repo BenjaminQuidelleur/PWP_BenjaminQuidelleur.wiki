@@ -174,8 +174,8 @@ ___
 |all albums|X||||| 
 |album|X|X||X|X| 
 |track|X|X|||X|
-|Resource Name 5||||||
-|Resource Name 5|||||| 
+|choreography|X|X|||X|
+|all choreography |X||||| 
 
 
 
