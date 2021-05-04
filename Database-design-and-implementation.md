@@ -131,8 +131,10 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for song table|unique primary key,auto-increment| Primary key, Foreign key in interactions table| 
 |title|varchar|string value with maximum characters 255|Title of the song||| 
-|album_id|integer|integer value with number width of 11|album identifier||Foreign key in album table| 
-|artist_id|integer|integer value with number width of 11|artist identifier||Foreign key in artists table| 
+|disc_number|integer|integer value|Disc number of the track|Default is 1||
+|track_number|integer|integer value|Track number on the disk|Default is 1||
+|album_id|integer|integer value with number width of 11|album identifier||Foreign key referring to album table| 
+|choreography_id|integer|integer value with number width of 11|choreography identifier||Foreign key referring to choreography table| 
 |lyrics|text|text value|Lyrics of the song||| 
 |length|integer|integer value|Time of the song||| 
 
@@ -151,13 +153,14 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 
 
-<strong>Artists</strong>
+<strong>Artist</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|integer values, can not be null|Primary key for artists table|unique primary key,auto-increment| Foreign key in songs table| 
 |name|string|string values, can not be null|Artist's name|| |
+|unique_name|string|string values, can not be null|Artist's unique name|| |
 
 
 
@@ -173,7 +176,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 |artist|string|text values, can not be null|Artist name|| |
 |discs|integer|integer values, can not be null|Number of discs|| |
 |genre|string|string values, can not be null|Album's genre|| |
-
+|artist_id|integer|integer value with number width of 11|artist identifier||Foreign key refering to artist table|
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
