@@ -120,20 +120,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
  
 
 
-<strong>Interactions</strong>
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-|id|integer|integer values, can not be null|Primary key for interactions table|unique primary key,auto-increment| Foreign key in Orders and Discount_user tables| 
-|track_id|integer|integer value with number width of 11|song identifier from song table||Foreign key belong to songs table| 
-|choreography_id|integer|integer value with number width of 11|choreography identifier from choreography table||Foreign key in choreography table| 
-|liked|integer|integer value with number width of 11|number of like on the song||| 
-|play_count|integer|integer value with number width of 11|number of vote on the song||| 
 
 
 
-<strong>Tracks</strong>
+
+<strong>Track</strong>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
