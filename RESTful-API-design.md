@@ -166,16 +166,16 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|         | **GET**|**PUT/PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|artist collection|X|||X|| 
-|artist item|X|X|||X|  
-|albums by artist|X|X||||  
-|all albums|X||||| 
-|album|X|X||X|X| 
-|track|X|X|||X|
-|choreography|X|X|||X|
-|all choreography |X||||| 
+|artist collection|X||X|| 
+|artist item|X|X||X|  
+|albums by artist|X|X|||  
+|all albums|X|||| 
+|album|X|X|X|X| 
+|track|X|X||X|
+|choreography|X|X||X|
+|all choreography |X|||| 
 
 
 
