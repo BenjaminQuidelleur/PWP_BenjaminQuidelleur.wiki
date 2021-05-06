@@ -167,7 +167,7 @@ ___
 :pencil2: *This table might serve you as a guide*
 
 |         | **GET**|**PUT/PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|:------: |:------:|:-----:|:------:|:--------:|
 |artist collection|X||X|| 
 |artist item|X|X||X|  
 |albums by artist|X|X|||  
