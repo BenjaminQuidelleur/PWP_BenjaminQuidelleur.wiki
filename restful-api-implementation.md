@@ -75,7 +75,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
-
+|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:--------:|
+|artist collection|X|||X|| 
+|artist item|X|X|||X|  
+|albums by artist|X|X||||  
+|all albums|X||||| 
+|album|X|X||X|X| 
+|track|X|X|||X|
+|choreography|X|X|||X|
+|all choreography |X||||| 
 
 
 ## Resources implementation
