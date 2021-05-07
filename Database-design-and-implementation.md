@@ -314,7 +314,8 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Database Design|Djamel Ramzi Nasri|2h| 
+|Database Design|Djamel Ramzi Nasri|4h| 
+|Database Design|Benjamin Quidelleur|2h| 
 |Database implementation|Benjamin Quidelleur|2h| 
 |Database testing|Benjamin Quidelleur|2h| 
 |||| 
