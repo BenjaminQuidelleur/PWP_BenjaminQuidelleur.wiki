@@ -76,7 +76,8 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: We could develop our API to add more resources related to the context of stadium or sport event.
+We could also add diferent routes to access data in a diferent way.
 
 
 
@@ -115,7 +116,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: What I would do diferently for this project is have more meeting with my partner to define things clearly. Also might be better to choose the multiple deliverable deadlines or ask more for feeback because we had to change our initial project ideas and design.
 
 
 
@@ -154,7 +155,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Testing was the hardest part of this project.
 
 
 
@@ -192,14 +193,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Some exercices we not really clear like the relationship meddling in Exercice 1
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Analysis and reflection|Benjamin Quidelleur|1h| 
+|Analysis and reflection|Djamel Ramzi Nasri|1h| 
 |||| 
 |||| 
 |||| 
