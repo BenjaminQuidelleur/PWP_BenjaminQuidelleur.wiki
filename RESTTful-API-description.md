@@ -243,8 +243,8 @@ For the simultaneous streaming of lyrics there is ChartLyrics Lyric API. ChartLy
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Overview|Djamel Ramzi Nasri|1h| 
+|Main concepts and relations|Benjamin Quidelleur|1h| 
+|API uses|Djamel Ramzi Nasri|1h| 
+|Related work|Benjamin Quidelleur|1h| 
 |||| 
