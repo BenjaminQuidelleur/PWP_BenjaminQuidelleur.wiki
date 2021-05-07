@@ -210,9 +210,10 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|List of implemented resources|Benjamin Quidelleur|1h| 
+|RESTful API implementation|Djamel Ramzi Nasri|4h| 
+|RESTful API implementation|Benjamin Quidelleur|4h| 
+|RESTful API testing|Djamel Ramzi Nasri|5h| 
+|RESTful API testing|Benjamin Quidelleur|4h| 
 
 
