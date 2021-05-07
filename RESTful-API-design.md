@@ -314,7 +314,8 @@ Statelessness: Our API communication between the client and the server always co
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Resources and relations|Djamel Ramzi Nasri|2h| 
+|Resources and relations|Benjamin Quidelleur|5h| 
+|Uniform interface|Benjamin Quidelleur|2h| 
+|API design|Benjamin Quidelleur|3h| 
+|REST conformance|Djamel Ramzi Nasri|2h| 
