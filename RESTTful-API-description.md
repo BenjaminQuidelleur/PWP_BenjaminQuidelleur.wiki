@@ -146,7 +146,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
  
 ![mainconceptAPI](https://github.com/BenjaminQuidelleur/PWP_BenjaminQuidelleur/blob/master/mainconceptAPIfinal.png)
 
-The API permits users to create interactions to perform with a crowd. An interaction can be composed of a track associated with a choreography. It can also be only a song or only a choreography. The API allows to find data about track, artist and album.
+The API permits user to retrieve data about tracks and choreographies in order to perform actions in a stadium.The api can fetch track associated with a choreography. It can also be only a track or only a choreography. The API allows to find data about track, artist and album.
 ## API uses
 ---
 <details>
